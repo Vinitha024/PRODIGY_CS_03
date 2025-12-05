@@ -100,18 +100,6 @@ From this task, I learned:
 
 ---
 
-## 📚 Learning Outcomes
-
-Through this task, I learned:
-
-- Basic cryptography concepts
-- How Caesar Cipher encryption works
-- GUI development using Python Tkinter
-- Using Git and GitHub for version control
-- Professional documentation practices
-
----
-
 ## 🧑‍💻 Author
 
 **Vinitha G**  
